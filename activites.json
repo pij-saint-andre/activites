@@ -1,0 +1,748 @@
+{
+ "activites": [
+  {
+   "id": "loup-garou",
+   "nom": "Loup-garou",
+   "phrase": "Le village dort, les loups-garous se réveillent... Démasque-les avant qu'il ne soit trop tard !",
+   "type": "Jeu",
+   "age": "Tous",
+   "min": 8,
+   "max": 18,
+   "lieu": "Intérieur",
+   "duree": "1 h",
+   "quand": "maintenant",
+   "preparation": "",
+   "materiel": [
+    "Un jeu de cartes Loup-garou (ou des papiers avec les rôles)"
+   ],
+   "etapes": [
+    "Mettez-vous en cercle et choisissez un meneur de jeu.",
+    "Le meneur distribue une carte rôle à chacun, sans la montrer.",
+    "La nuit, tout le monde ferme les yeux et les loups-garous choisissent une victime.",
+    "Le jour, le village débat et vote pour éliminer un suspect.",
+    "La partie s'arrête quand tous les loups ou tous les villageois sont éliminés."
+   ],
+   "niveau": "Facile",
+   "risques": "",
+   "animateur": "Pas nécessaire",
+   "photos": [],
+   "emo": "🐺"
+  },
+  {
+   "id": "blind-test",
+   "nom": "Blind test musical",
+   "phrase": "Écoute les premières notes et trouve le titre avant les autres équipes.",
+   "type": "Jeu",
+   "age": "Tous",
+   "min": 4,
+   "max": 20,
+   "lieu": "Intérieur",
+   "duree": "45 min",
+   "quand": "apres-midi",
+   "preparation": "Préparer une playlist d'une trentaine de titres (variés, toutes les époques) et brancher l'enceinte.",
+   "materiel": [
+    "Une enceinte",
+    "Un téléphone ou un ordinateur avec la playlist",
+    "Papier et stylos pour les scores"
+   ],
+   "etapes": [
+    "Formez des équipes de 2 à 5.",
+    "Choisissez chacun un buzzer : un son, un geste ou une main levée.",
+    "Le maître du jeu lance un extrait de 10 secondes.",
+    "La première équipe qui trouve le titre et l'artiste marque 2 points, un seul des deux 1 point.",
+    "L'équipe avec le plus de points à la fin gagne."
+   ],
+   "niveau": "Facile",
+   "risques": "Garder un volume raisonnable.",
+   "animateur": "Au début seulement",
+   "photos": [],
+   "emo": "🎵"
+  },
+  {
+   "id": "times-up-maison",
+   "nom": "Time's Up fait maison",
+   "phrase": "Fais deviner des célébrités en 3 manches : avec des mots, avec un seul mot, puis en mime.",
+   "type": "Jeu",
+   "age": "Tous",
+   "min": 4,
+   "max": 12,
+   "lieu": "Intérieur",
+   "duree": "1 h",
+   "quand": "maintenant",
+   "preparation": "",
+   "materiel": [
+    "Des petits papiers",
+    "Des stylos",
+    "Un sablier ou un chronomètre (téléphone)"
+   ],
+   "etapes": [
+    "Chacun écrit 5 noms de personnages connus sur des papiers, pliés dans un bol.",
+    "Formez 2 équipes.",
+    "Manche 1 : tu fais deviner un maximum de noms en 30 secondes, avec toutes les phrases que tu veux.",
+    "Manche 2 : avec les mêmes papiers, un seul mot autorisé.",
+    "Manche 3 : uniquement en mime. On additionne les points des 3 manches."
+   ],
+   "niveau": "Facile",
+   "risques": "",
+   "animateur": "Pas nécessaire",
+   "photos": [],
+   "emo": "⏳"
+  },
+  {
+   "id": "quiz-equipes",
+   "nom": "Quiz culture générale par équipes",
+   "phrase": "Sport, musique, séries, géographie : prouve que ton équipe sait tout.",
+   "type": "Jeu",
+   "age": "Tous",
+   "min": 4,
+   "max": 24,
+   "lieu": "Intérieur",
+   "duree": "1 h",
+   "quand": "lendemain",
+   "preparation": "Préparer 30 à 40 questions par thèmes (ou les faire écrire par les jeunes la veille) et une feuille de score.",
+   "materiel": [
+    "Les questions imprimées",
+    "Papier et stylos",
+    "Un tableau pour les scores"
+   ],
+   "etapes": [
+    "Formez des équipes et trouvez un nom d'équipe.",
+    "Le maître du quiz lit les questions thème par thème.",
+    "Chaque équipe écrit sa réponse sans crier.",
+    "On corrige à la fin de chaque thème.",
+    "Dernière manche : une question bonus à double points."
+   ],
+   "niveau": "Facile",
+   "risques": "",
+   "animateur": "Au début seulement",
+   "photos": [],
+   "emo": "❓"
+  },
+  {
+   "id": "pictionary-geant",
+   "nom": "Pictionary géant",
+   "phrase": "Dessine au tableau et fais deviner ton mot à ton équipe avant la fin du temps.",
+   "type": "Jeu",
+   "age": "Tous",
+   "min": 4,
+   "max": 16,
+   "lieu": "Intérieur",
+   "duree": "45 min",
+   "quand": "maintenant",
+   "preparation": "",
+   "materiel": [
+    "Un tableau blanc ou des grandes feuilles",
+    "Des feutres",
+    "Des papiers avec des mots à faire deviner"
+   ],
+   "etapes": [
+    "Écrivez des mots sur des papiers (objets, métiers, films...).",
+    "Formez 2 équipes.",
+    "Un joueur tire un mot et le dessine, sans lettres ni chiffres.",
+    "Son équipe a 1 minute pour trouver.",
+    "On change de dessinateur à chaque tour."
+   ],
+   "niveau": "Facile",
+   "risques": "",
+   "animateur": "Pas nécessaire",
+   "photos": [],
+   "emo": "🖍️"
+  },
+  {
+   "id": "tournoi-jeux-societe",
+   "nom": "Tournoi de jeux de société",
+   "phrase": "Plusieurs tables, plusieurs jeux, un classement général : qui sera le champion de l'après-midi ?",
+   "type": "Jeu",
+   "age": "Tous",
+   "min": 6,
+   "max": 20,
+   "lieu": "Intérieur",
+   "duree": "2 h",
+   "quand": "apres-midi",
+   "preparation": "Choisir 3 ou 4 jeux rapides, installer une table par jeu et préparer un tableau des scores.",
+   "materiel": [
+    "3 ou 4 jeux de société rapides",
+    "Un tableau des scores"
+   ],
+   "etapes": [
+    "Installez une table par jeu.",
+    "Formez des groupes de 3 ou 4.",
+    "Chaque groupe joue 20 minutes sur une table, puis change.",
+    "Le gagnant de chaque table marque 3 points, le deuxième 1 point.",
+    "On annonce le classement à la fin."
+   ],
+   "niveau": "Facile",
+   "risques": "",
+   "animateur": "Au début seulement",
+   "photos": [],
+   "emo": "🏆"
+  },
+  {
+   "id": "escape-game-maison",
+   "nom": "Escape game fait maison",
+   "phrase": "Créez une énigme géante pour un autre groupe : cadenas, codes cachés et indices.",
+   "type": "Jeu",
+   "age": "Tous",
+   "min": 4,
+   "max": 10,
+   "lieu": "Intérieur",
+   "duree": "Plusieurs séances",
+   "quand": "plusieurs-jours",
+   "preparation": "Écrire le scénario, fabriquer les énigmes, trouver des cadenas à code et réserver une salle pour le jour du jeu.",
+   "materiel": [
+    "Cadenas à code",
+    "Boîtes",
+    "Papier, feutres, enveloppes",
+    "Un chronomètre"
+   ],
+   "etapes": [
+    "Choisissez une histoire (un trésor, une évasion, une enquête).",
+    "Inventez 4 ou 5 énigmes qui s'enchaînent : chacune donne le code de la suivante.",
+    "Fabriquez et cachez les énigmes dans la salle.",
+    "Testez le parcours vous-mêmes.",
+    "Faites jouer un autre groupe en 45 minutes chrono."
+   ],
+   "niveau": "Difficile",
+   "risques": "",
+   "animateur": "Obligatoire",
+   "photos": [],
+   "emo": "🔐"
+  },
+  {
+   "id": "murder-party",
+   "nom": "Murder party",
+   "phrase": "Un crime, des suspects, des indices : chacun joue un personnage et l'enquête commence.",
+   "type": "Jeu",
+   "age": "14-17 ans",
+   "min": 8,
+   "max": 16,
+   "lieu": "Intérieur",
+   "duree": "Une après-midi",
+   "quand": "plusieurs-jours",
+   "preparation": "Écrire ou trouver un scénario, préparer les fiches personnages et les indices, distribuer les rôles quelques jours avant pour les costumes.",
+   "materiel": [
+    "Fiches personnages",
+    "Indices imprimés",
+    "Quelques accessoires de costume"
+   ],
+   "etapes": [
+    "Chacun reçoit son personnage et ses secrets.",
+    "Le meneur annonce le crime.",
+    "Les joueurs discutent, s'interrogent et échangent des indices.",
+    "À la fin, chacun écrit le nom du coupable.",
+    "Le meneur révèle la solution."
+   ],
+   "niveau": "Moyen",
+   "risques": "",
+   "animateur": "Obligatoire",
+   "photos": [],
+   "emo": "🕵️"
+  },
+  {
+   "id": "debat-mouvant",
+   "nom": "Débat mouvant",
+   "phrase": "Une phrase, deux côtés de la salle : tu te places selon ton avis et tu essaies de convaincre les autres.",
+   "type": "Autre",
+   "age": "14-17 ans",
+   "min": 6,
+   "max": 20,
+   "lieu": "Intérieur",
+   "duree": "45 min",
+   "quand": "apres-midi",
+   "preparation": "Choisir 5 ou 6 affirmations qui font réagir (réseaux sociaux, école, argent de poche...).",
+   "materiel": [
+    "La liste des affirmations",
+    "Du ruban adhésif pour tracer une ligne au sol"
+   ],
+   "etapes": [
+    "Tracez une ligne au milieu de la salle : d'un côté « d'accord », de l'autre « pas d'accord ».",
+    "L'animateur lit une affirmation.",
+    "Chacun se place, sans rester sur la ligne.",
+    "Chaque camp donne ses arguments, un par un.",
+    "Si un argument te fait changer d'avis, tu changes de côté."
+   ],
+   "niveau": "Moyen",
+   "risques": "Rappeler la règle : on critique les idées, pas les personnes.",
+   "animateur": "Obligatoire",
+   "photos": [],
+   "emo": "🗣️"
+  },
+  {
+   "id": "impro",
+   "nom": "Matchs d'impro",
+   "phrase": "Un thème, une contrainte, 2 minutes : monte sur scène et invente une scène sans rien préparer.",
+   "type": "Autre",
+   "age": "Tous",
+   "min": 4,
+   "max": 16,
+   "lieu": "Intérieur",
+   "duree": "1 h",
+   "quand": "maintenant",
+   "preparation": "",
+   "materiel": [
+    "Des papiers avec des thèmes",
+    "Un chronomètre"
+   ],
+   "etapes": [
+    "Écrivez des thèmes sur des papiers (au supermarché, un entretien d'embauche, sur la Lune...).",
+    "Formez 2 équipes et un arbitre.",
+    "L'arbitre tire un thème et une contrainte (en chantant, sans parler, en vieillards...).",
+    "2 ou 3 joueurs improvisent la scène pendant 2 minutes.",
+    "Le public vote pour la meilleure équipe."
+   ],
+   "niveau": "Moyen",
+   "risques": "",
+   "animateur": "Pas nécessaire",
+   "photos": [],
+   "emo": "🎭"
+  },
+  {
+   "id": "karaoke",
+   "nom": "Karaoké",
+   "phrase": "Choisis ta chanson, prends le micro et chante, seul ou en duo.",
+   "type": "Autre",
+   "age": "Tous",
+   "min": 3,
+   "max": 20,
+   "lieu": "Intérieur",
+   "duree": "1 h",
+   "quand": "apres-midi",
+   "preparation": "Brancher l'enceinte et l'écran, vérifier qu'on a accès à des vidéos karaoké.",
+   "materiel": [
+    "Une enceinte",
+    "Un écran ou un ordinateur",
+    "Un micro si possible"
+   ],
+   "etapes": [
+    "Chacun écrit sa chanson sur une liste de passage.",
+    "On passe à tour de rôle, seul, en duo ou en groupe.",
+    "Le public encourage, on ne se moque pas.",
+    "Pour finir : une chanson tous ensemble."
+   ],
+   "niveau": "Facile",
+   "risques": "Garder un volume raisonnable.",
+   "animateur": "Au début seulement",
+   "photos": [],
+   "emo": "🎤"
+  },
+  {
+   "id": "stop-motion",
+   "nom": "Film en stop-motion",
+   "phrase": "Fais bouger des objets image par image et réalise ton propre petit film d'animation.",
+   "type": "Numérique",
+   "age": "Tous",
+   "min": 2,
+   "max": 8,
+   "lieu": "Intérieur",
+   "duree": "2 h",
+   "quand": "lendemain",
+   "preparation": "Installer une appli de stop-motion gratuite sur la tablette ou un téléphone, prévoir des objets ou de la pâte à modeler.",
+   "materiel": [
+    "Une tablette ou un téléphone avec une appli de stop-motion",
+    "Un support pour tenir l'appareil",
+    "Figurines, objets ou pâte à modeler"
+   ],
+   "etapes": [
+    "Écrivez une histoire très courte : un début, un problème, une fin.",
+    "Installez le décor et fixez la tablette pour qu'elle ne bouge pas.",
+    "Prenez une photo, bougez un peu les objets, reprenez une photo.",
+    "Il faut environ 10 photos pour 1 seconde de film.",
+    "Ajoutez du son ou de la musique et montrez votre film."
+   ],
+   "niveau": "Moyen",
+   "risques": "Ne filmer aucun visage sans autorisation.",
+   "animateur": "Au début seulement",
+   "photos": [],
+   "emo": "🎬"
+  },
+  {
+   "id": "podcast",
+   "nom": "Enregistrer un podcast",
+   "phrase": "Choisis un sujet qui te parle et enregistre ta propre émission, comme à la radio.",
+   "type": "Numérique",
+   "age": "14-17 ans",
+   "min": 2,
+   "max": 6,
+   "lieu": "Intérieur",
+   "duree": "2 h",
+   "quand": "lendemain",
+   "preparation": "Préparer un téléphone ou un ordinateur avec une appli d'enregistrement et réserver une salle calme.",
+   "materiel": [
+    "Un téléphone ou un ordinateur",
+    "Un micro si possible",
+    "Papier pour le déroulé"
+   ],
+   "etapes": [
+    "Choisissez un sujet et un nom d'émission.",
+    "Écrivez le déroulé : introduction, 2 ou 3 parties, conclusion.",
+    "Répartissez les rôles : animateur, invité, chroniqueur.",
+    "Enregistrez dans une pièce calme.",
+    "Réécoutez et coupez ce qui ne va pas."
+   ],
+   "niveau": "Moyen",
+   "risques": "Pas de nom de famille ni d'info personnelle dans l'émission.",
+   "animateur": "Au début seulement",
+   "photos": [],
+   "emo": "🎙️"
+  },
+  {
+   "id": "defi-photo",
+   "nom": "Défi photo",
+   "phrase": "Une liste de défis photo à relever en équipe : le plus créatif gagne.",
+   "type": "Numérique",
+   "age": "Tous",
+   "min": 4,
+   "max": 16,
+   "lieu": "Les deux",
+   "duree": "1 h",
+   "quand": "apres-midi",
+   "preparation": "Écrire une liste de 10 défis (une ombre bizarre, quelque chose de rouge, une photo vue d'en bas...) et prévoir un appareil par équipe.",
+   "materiel": [
+    "Un appareil photo ou une tablette par équipe",
+    "La liste des défis"
+   ],
+   "etapes": [
+    "Formez des équipes de 2 à 4.",
+    "Chaque équipe reçoit la même liste de défis.",
+    "Vous avez 40 minutes pour prendre une photo par défi.",
+    "On regarde toutes les photos ensemble.",
+    "Tout le monde vote pour la photo la plus créative de chaque défi."
+   ],
+   "niveau": "Facile",
+   "risques": "Aucune photo de personne sans son accord. Rester dans la zone autorisée.",
+   "animateur": "Au début seulement",
+   "photos": [],
+   "emo": "📸"
+  },
+  {
+   "id": "tournoi-jeu-video",
+   "nom": "Tournoi de jeu vidéo",
+   "phrase": "Course, foot ou combat : affronte les autres dans un tournoi à élimination.",
+   "type": "Numérique",
+   "age": "Tous",
+   "min": 4,
+   "max": 16,
+   "lieu": "Intérieur",
+   "duree": "2 h",
+   "quand": "apres-midi",
+   "preparation": "Brancher la console, choisir un jeu adapté à l'âge (PEGI) et dessiner le tableau du tournoi.",
+   "materiel": [
+    "Une console et des manettes",
+    "Un écran",
+    "Un tableau du tournoi"
+   ],
+   "etapes": [
+    "Inscrivez les joueurs sur le tableau.",
+    "Tirez au sort les matchs.",
+    "Le gagnant de chaque match passe au tour suivant.",
+    "Ceux qui attendent peuvent commenter le match.",
+    "Finale et remise du titre de champion."
+   ],
+   "niveau": "Facile",
+   "risques": "Vérifier que le jeu est adapté à l'âge des joueurs (PEGI).",
+   "animateur": "Au début seulement",
+   "photos": [],
+   "emo": "🎮"
+  },
+  {
+   "id": "creer-jeu-societe",
+   "nom": "Inventer un jeu de société",
+   "phrase": "Imagine les règles, dessine le plateau et fais tester ton jeu aux autres.",
+   "type": "Manuelle",
+   "age": "Tous",
+   "min": 2,
+   "max": 8,
+   "lieu": "Intérieur",
+   "duree": "Plusieurs séances",
+   "quand": "lendemain",
+   "preparation": "Sortir carton, feuilles, feutres, dés et pions de récupération.",
+   "materiel": [
+    "Carton ou grandes feuilles",
+    "Feutres et crayons",
+    "Dés et pions",
+    "Ciseaux et colle"
+   ],
+   "etapes": [
+    "Choisissez un thème (le collège, l'espace, la ville...).",
+    "Écrivez le but du jeu et les règles en 5 lignes maximum.",
+    "Dessinez le plateau et fabriquez les cartes.",
+    "Faites une partie test et corrigez ce qui ne marche pas.",
+    "Proposez votre jeu à un autre groupe."
+   ],
+   "niveau": "Moyen",
+   "risques": "Ciseaux.",
+   "animateur": "Au début seulement",
+   "photos": [],
+   "emo": "♟️"
+  },
+  {
+   "id": "theque",
+   "nom": "Thèque",
+   "phrase": "Frappe la balle, cours autour des bases et marque des points pour ton équipe.",
+   "type": "Sport",
+   "age": "Tous",
+   "min": 8,
+   "max": 20,
+   "lieu": "Extérieur",
+   "duree": "1 h",
+   "quand": "apres-midi",
+   "preparation": "Sortir le matériel et installer 4 bases sur le terrain.",
+   "materiel": [
+    "Une batte en mousse ou une raquette",
+    "Une balle souple",
+    "4 plots ou cerceaux pour les bases"
+   ],
+   "etapes": [
+    "Formez 2 équipes : les batteurs et les défenseurs.",
+    "Un batteur frappe la balle et court vers les bases.",
+    "Les défenseurs renvoient la balle au lanceur le plus vite possible.",
+    "Chaque tour complet rapporte 1 point.",
+    "On change de rôle après 3 batteurs éliminés."
+   ],
+   "niveau": "Facile",
+   "risques": "Balle souple uniquement. Échauffement avant de courir.",
+   "animateur": "Obligatoire",
+   "photos": [],
+   "emo": "⚾"
+  },
+  {
+   "id": "ultimate",
+   "nom": "Ultimate frisbee",
+   "phrase": "Un sport d'équipe sans contact et sans arbitre : fais tes passes et marque dans la zone adverse.",
+   "type": "Sport",
+   "age": "Tous",
+   "min": 6,
+   "max": 16,
+   "lieu": "Extérieur",
+   "duree": "1 h",
+   "quand": "apres-midi",
+   "preparation": "Sortir le frisbee et les plots, délimiter le terrain.",
+   "materiel": [
+    "Un frisbee",
+    "8 plots",
+    "Des chasubles"
+   ],
+   "etapes": [
+    "Délimitez un terrain avec une zone d'en-but à chaque bout.",
+    "Formez 2 équipes.",
+    "Celui qui a le frisbee ne court pas : il a 10 secondes pour faire une passe.",
+    "Si le frisbee tombe ou est intercepté, l'autre équipe le récupère.",
+    "Un point quand un joueur attrape le frisbee dans la zone adverse."
+   ],
+   "niveau": "Moyen",
+   "risques": "Échauffement avant de courir. Pas de contact.",
+   "animateur": "Obligatoire",
+   "photos": [],
+   "emo": "🥏"
+  },
+  {
+   "id": "course-orientation",
+   "nom": "Course d'orientation",
+   "phrase": "Une carte, des balises cachées : trouve-les toutes le plus vite possible.",
+   "type": "Sport",
+   "age": "Tous",
+   "min": 4,
+   "max": 20,
+   "lieu": "Extérieur",
+   "duree": "1 h 30",
+   "quand": "plusieurs-jours",
+   "preparation": "Dessiner une carte du lieu, cacher 10 balises avec un code chacune, préparer les cartons de contrôle. Prévoir le déplacement et les autorisations si on sort du Point Jeunes.",
+   "materiel": [
+    "Une carte du lieu par équipe",
+    "10 balises (papiers avec un code)",
+    "Cartons de contrôle et stylos",
+    "Un chronomètre"
+   ],
+   "etapes": [
+    "Formez des équipes de 2 ou 3.",
+    "Chaque équipe reçoit la carte et un carton de contrôle.",
+    "Trouvez les balises et notez leur code.",
+    "Revenez au point de départ avant la fin du temps.",
+    "L'équipe la plus rapide avec tous les codes gagne."
+   ],
+   "niveau": "Moyen",
+   "risques": "Rester dans la zone définie, toujours en équipe.",
+   "animateur": "Obligatoire",
+   "photos": [],
+   "emo": "🧭"
+  },
+  {
+   "id": "choregraphie",
+   "nom": "Créer une chorégraphie",
+   "phrase": "Choisis un son et invente une danse avec ton groupe, puis présente-la aux autres.",
+   "type": "Sport",
+   "age": "Tous",
+   "min": 2,
+   "max": 12,
+   "lieu": "Intérieur",
+   "duree": "1 h 30",
+   "quand": "apres-midi",
+   "preparation": "Libérer de la place dans la salle et brancher l'enceinte.",
+   "materiel": [
+    "Une enceinte",
+    "De la musique"
+   ],
+   "etapes": [
+    "Choisissez une musique (1 minute suffit).",
+    "Chacun propose un ou deux mouvements.",
+    "Assemblez les mouvements dans l'ordre.",
+    "Répétez jusqu'à être synchronisés.",
+    "Présentez votre chorégraphie aux autres."
+   ],
+   "niveau": "Moyen",
+   "risques": "S'échauffer avant de danser.",
+   "animateur": "Pas nécessaire",
+   "photos": [],
+   "emo": "💃"
+  },
+  {
+   "id": "jeux-cooperatifs",
+   "nom": "Défis coopératifs",
+   "phrase": "Des défis impossibles à réussir seul : il faudra toute l'équipe pour y arriver.",
+   "type": "Jeu",
+   "age": "11-13 ans",
+   "min": 6,
+   "max": 16,
+   "lieu": "Les deux",
+   "duree": "1 h",
+   "quand": "maintenant",
+   "preparation": "",
+   "materiel": [
+    "Une corde",
+    "Une balle",
+    "Du ruban adhésif"
+   ],
+   "etapes": [
+    "Défi 1 : toute l'équipe se range par date d'anniversaire, sans parler.",
+    "Défi 2 : faire passer une balle de main en main sans la faire tomber, en accélérant.",
+    "Défi 3 : tenir tous dans un carré tracé au sol, qu'on rétrécit à chaque tour.",
+    "Après chaque défi, on discute : qu'est-ce qui a marché ?"
+   ],
+   "niveau": "Facile",
+   "risques": "",
+   "animateur": "Au début seulement",
+   "photos": [],
+   "emo": "🤝"
+  },
+  {
+   "id": "jeu-de-piste-numerique",
+   "nom": "Rallye QR codes",
+   "phrase": "Scanne les QR codes cachés et réponds aux questions pour trouver la suite du parcours.",
+   "type": "Numérique",
+   "age": "Tous",
+   "min": 4,
+   "max": 16,
+   "lieu": "Les deux",
+   "duree": "1 h",
+   "quand": "plusieurs-jours",
+   "preparation": "Écrire 8 à 10 questions, créer un QR code pour chacune avec un générateur gratuit, les imprimer et les cacher.",
+   "materiel": [
+    "QR codes imprimés",
+    "Une tablette ou un téléphone par équipe",
+    "Feuille de réponses"
+   ],
+   "etapes": [
+    "Formez des équipes de 2 ou 3.",
+    "Scannez le premier QR code : il donne une question et un indice pour trouver le suivant.",
+    "Notez vos réponses.",
+    "Le parcours se termine au dernier QR code.",
+    "L'équipe la plus rapide avec le plus de bonnes réponses gagne."
+   ],
+   "niveau": "Moyen",
+   "risques": "Rester dans la zone définie.",
+   "animateur": "Au début seulement",
+   "photos": [],
+   "emo": "📱"
+  },
+  {
+   "id": "fresque-collective",
+   "nom": "Fresque collective",
+   "phrase": "Une grande feuille, un thème, et chacun ajoute sa touche pour créer une œuvre commune.",
+   "type": "Manuelle",
+   "age": "Tous",
+   "min": 3,
+   "max": 15,
+   "lieu": "Intérieur",
+   "duree": "Une après-midi",
+   "quand": "lendemain",
+   "preparation": "Trouver un rouleau de papier, protéger les tables et sortir la peinture.",
+   "materiel": [
+    "Rouleau de papier kraft",
+    "Peinture, pinceaux et feutres",
+    "Bâches ou journaux pour protéger"
+   ],
+   "etapes": [
+    "Choisissez un thème ensemble.",
+    "Tracez les grandes zones au crayon.",
+    "Chacun prend une zone et commence à peindre.",
+    "Reliez les zones entre elles pour que la fresque soit une seule œuvre.",
+    "Rangez et nettoyez le matériel."
+   ],
+   "niveau": "Facile",
+   "risques": "Peinture : protéger les vêtements.",
+   "animateur": "Au début seulement",
+   "photos": [],
+   "emo": "🎨"
+  },
+  {
+   "id": "memory-kim",
+   "nom": "Jeux de Kim",
+   "phrase": "Observe, mémorise, puis retrouve ce qui a disparu. Simple mais redoutable.",
+   "type": "Jeu",
+   "age": "11-13 ans",
+   "min": 2,
+   "max": 12,
+   "lieu": "Intérieur",
+   "duree": "30 min",
+   "quand": "maintenant",
+   "preparation": "",
+   "materiel": [
+    "Une quinzaine de petits objets",
+    "Un tissu pour les cacher"
+   ],
+   "etapes": [
+    "Posez une quinzaine d'objets sur une table.",
+    "Tout le monde les regarde pendant 1 minute.",
+    "Cachez-les avec un tissu et retirez un ou deux objets.",
+    "Le premier qui trouve ce qui manque marque un point.",
+    "Variante : écrire de mémoire la liste de tous les objets."
+   ],
+   "niveau": "Facile",
+   "risques": "",
+   "animateur": "Pas nécessaire",
+   "photos": [],
+   "emo": "🧠"
+  },
+  {
+   "id": "mini-olympiades",
+   "nom": "Mini-olympiades",
+   "phrase": "Des épreuves courtes et drôles, des équipes, un podium : que les jeux commencent !",
+   "type": "Sport",
+   "age": "Tous",
+   "min": 8,
+   "max": 24,
+   "lieu": "Extérieur",
+   "duree": "Une après-midi",
+   "quand": "lendemain",
+   "preparation": "Choisir 5 ou 6 épreuves simples (lancer de précision, relais, course en sac...), préparer le matériel et une feuille de score.",
+   "materiel": [
+    "Plots",
+    "Balles et cerceaux",
+    "Sacs pour la course en sac",
+    "Feuille de score et chronomètre"
+   ],
+   "etapes": [
+    "Installez un atelier par épreuve.",
+    "Formez des équipes et trouvez un nom.",
+    "Chaque équipe passe sur tous les ateliers.",
+    "On note les points à chaque épreuve.",
+    "Podium et applaudissements pour finir."
+   ],
+   "niveau": "Facile",
+   "risques": "Échauffement avant de commencer. Prévoir de l'eau.",
+   "animateur": "Obligatoire",
+   "photos": [],
+   "emo": "🥇"
+  }
+ ]
+}
